@@ -6,7 +6,7 @@
 
 ### Building thoughtful software, from interface to API.
 
-<a href="https://collince.cc.cd">🌐 Portfolio</a> &nbsp;·&nbsp;
+<a href="http://mrofflinedev.me/personal-portfolio/">🌐 Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:collinswawire060@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
 <a href="https://github.com/mrofflinedev?tab=repositories">🗂️ Explore all repositories</a>
 
@@ -24,7 +24,7 @@
 
 ## 👋 About me
 
-I’m **Collins Wawire**, a **Software Engineer and Full-Stack Developer** based in Kenya 🇰🇪. I enjoy taking an idea through the full development journey: shaping a useful experience, building the interface, connecting application logic and APIs, and refining the result into practical software.
+Hello 👋 I’m **Collins Wawire**, a **Software Engineer and Full-Stack Developer** based in Kenya 🇰🇪. I enjoy taking an idea through the full development journey: shaping a useful experience, building the interface, connecting application logic and APIs, and refining the result into practical software.
 
 My repositories reflect a broad mix of hands-on work and learning—from **JavaScript and Python applications** to **payment-integration experiments, management systems, portfolio sites, and responsive web experiences**. I bring a curious, product-minded approach to each project and keep building my skills in backend engineering and distributed systems.
 
@@ -130,7 +130,7 @@ Browse the full project shelf—organized by theme. These repositories include e
 ## 🌍 Let’s connect
 
 <p>
-  <a href="https://collince.cc.cd"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="http://mrofflinedev.me/personal-portfolio/"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:collinswawire060@gmail.com"><img src="https://img.shields.io/badge/Email-E4405F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://instagram.com/mr_offline01"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://tiktok.com/@mr_offline01"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
