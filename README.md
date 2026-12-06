@@ -124,7 +124,7 @@ Browse the full project shelf—organized by theme. These repositories include e
 </div>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=mrofflinedev&bg_color=0d1117&color=00c9a7&line=6a11cb&point=ffb703&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+  <img width="100%" src="https://ghchart.rshah.org/00c9a7/mrofflinedev" alt="GitHub contribution chart" />
 </div>
 
 ## 🌍 Let’s connect
