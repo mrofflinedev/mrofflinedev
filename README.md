@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mrofflinedev">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,35:2575fc,70:00c9a7,100:ffb703&height=220&section=header&text=COLLINS%20WAWIRE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=17&descAlignY=60" alt="Collins Wawire — Software Engineer and Full-Stack Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,35:2575fc,70:00c9a7,100:ffb703&height=220&section=header&text=COLLINS%20WAWIRE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=17&descAlignY=60" alt="Collins Wawire — Software Engineer | Full-Stack Developer" />
 </a>
 
 ### Building thoughtful software, from interface to API.
@@ -12,7 +12,7 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=00C9A7&center=true&vCenter=true&width=720&height=55&lines=Software+Engineer+%7C+Full-Stack+Developer;Designing+clean%2C+responsive+web+experiences;Building+JavaScript+and+Python+applications;Creating+APIs%2C+backend+services+%26+integrations;Exploring+payments%2C+healthcare+%26+education+tech;Turning+ideas+into+useful+digital+products;Learning+Rust+and+distributed+systems;Made+with+curiosity+in+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Software Engineer and Full-Stack Developer building web experiences, APIs, integrations, and practical digital products" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=00C9A7&center=true&vCenter=true&width=720&height=55&lines=Software+Engineer+%7C+Full-Stack+Developer;Designing+clean%2C+responsive+web+experiences;Building+JavaScript+and+Python+applications;Creating+APIs%2C+backend+services+%26+integrations;Exploring+payments%2C+healthcare+%26+education+tech;Turning+ideas+into+useful+digital+products;Learning+Rust+and+distributed+systems;Made+with+curiosity+in+Kenya+%F0%9F%87%B0%F0%9F%87%AA" alt="Software Engineer || Full-Stack Developer building web experiences, APIs, integrations, and practical digital products" />
 
 <br />
 
@@ -132,8 +132,8 @@ Browse the full project shelf—organized by theme. These repositories include e
 <p>
   <a href="http://mrofflinedev.me/personal-portfolio/"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:collinswawire060@gmail.com"><img src="https://img.shields.io/badge/Email-E4405F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://instagram.com/mr_offline01"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://tiktok.com/@mr_offline01"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://instagram.com/mrofflinedev"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://tiktok.com/@mrofflinedev"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://github.com/mrofflinedev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2575FC?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
 </p>
 
