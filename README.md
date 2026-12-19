@@ -8,7 +8,7 @@
 
 <a href="http://mrofflinedev.me/personal-portfolio/">🌐 Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:collinswawire060@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
-<a href="https://wa.me/254796943289">💬 WhatsApp: +254 796 943 289</a> &nbsp;·&nbsp;
+<a href="https://wa.me/254796943289">💬 WhatsApp</a> &nbsp;·&nbsp;
 <a href="https://github.com/mrofflinedev?tab=repositories">🗂️ Explore all repositories</a>
 
 <br />
@@ -136,6 +136,7 @@ Browse the full project shelf—organized by theme. These repositories include e
   <a href="https://instagram.com/mrofflinedev"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://tiktok.com/@mrofflinedev"><img src="https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
   <a href="https://github.com/mrofflinedev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-2575FC?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" /></a>
+  <a href="https://wa.me/254796943289">💬 WhatsApp</a> &nbsp;·&nbsp;
 </p>
 
 <div align="center">
