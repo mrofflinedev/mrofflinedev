@@ -8,6 +8,7 @@
 
 <a href="http://mrofflinedev.me/personal-portfolio/">🌐 Portfolio</a> &nbsp;·&nbsp;
 <a href="mailto:collinswawire060@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
+<a href="https://wa.me/254796943289">💬 WhatsApp: +254 796 943 289</a> &nbsp;·&nbsp;
 <a href="https://github.com/mrofflinedev?tab=repositories">🗂️ Explore all repositories</a>
 
 <br />
